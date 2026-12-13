@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accessibility Service Disclosure â€” FrostLock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">&#10052; FrostLock Legal</a>
+      <h1>Accessibility Service Disclosure</h1>
+      <div class="meta">Effective Date: December 13, 2026 &middot; App: FrostLock (com.frostlock.app)</div>
+    </header>
+    <div class="badge-box">
+      <strong>Google Play Prominent Disclosure</strong>
+      <span>Dedicated explanation of FrostLock's optional AccessibilityService API usage and zero-collection guarantee.</span>
+    </div>
+    <section>
+  <h2>1. Purpose of AccessibilityService API</h2>
+  <p>FrostLock's optional Web Protection Shield uses the Android <code>AccessibilityService</code> API (<code>WebFilterAccessibilityService</code>) strictly for two user-enabled digital wellbeing features:</p>
+  <ul>
+    <li><strong>Real-Time Web Filtering:</strong> Inspecting the URL address bar in supported Android web browsers (including Chrome, Brave, Samsung Internet, Firefox, Edge, Opera, and DuckDuckGo) to immediately block adult websites, gambling platforms, and domains or keywords added to your personal blacklist.</li>
+    <li><strong>Prompt Foreground App Detection:</strong> Detecting transitions between foreground apps so cooldown overlays activate reliably with minimal battery impact.</li>
+  </ul>
+</section>
+<section>
+  <h2>2. Exact Data Accessed</h2>
+  <p>Only when explicitly enabled by you in Android Accessibility Settings does the service inspect:</p>
+  <ul>
+    <li>The text or content description of browser URL address-bar view nodes.</li>
+    <li>The Android package name of the currently active foreground window.</li>
+  </ul>
+</section>
+<section>
+  <h2>3. Zero Storage &amp; Zero Transmission Guarantee</h2>
+  <ul>
+    <li>All URL evaluation occurs transiently in device memory (RAM) using FrostLock's local filter rules.</li>
+    <li>FrostLock <strong>never</strong> saves, logs, or builds a browsing history.</li>
+    <li>FrostLock <strong>never</strong> reads passwords, text messages, keystrokes, emails, or financial screens.</li>
+    <li>FrostLock <strong>never</strong> transmits accessibility data to any server or third party.</li>
+  </ul>
+</section>
+<section>
+  <h2>4. Optional Use &amp; Revoking Consent</h2>
+  <p>Accessibility access is completely optional and requires your affirmative consent in-app before opening Android Settings. You can revoke access at any time via <strong>Android Settings &rarr; Accessibility &rarr; Downloaded apps &rarr; FrostLock</strong>.</p>
+</section>
+    <footer>
+  <span>&copy; 2026 FrostLock. All rights reserved.</span>
+  <span>
+    <a href="index.html">Legal Hub</a> &middot;
+    <a href="privacy-policy.html">Privacy</a> &middot;
+    <a href="terms-of-service.html">Terms</a> &middot;
+    <a href="accessibility-disclosure.html">Accessibility</a> &middot;
+    <a href="refund-policy.html">Refunds</a> &middot;
+    <a href="data-deletion.html">Data Deletion</a>
+  </span>
+</footer>
+  </div>
+</body>
+</html>

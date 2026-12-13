@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy â€” FrostLock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">&#10052; FrostLock Legal</a>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 13, 2026 &middot; App: FrostLock (com.frostlock.app)</div>
+    </header>
+    <div class="badge-box">
+      <strong>100% On-Device Privacy</strong>
+      <span>Zero accounts, zero trackers, zero cloud uploads. Your usage data never leaves your phone.</span>
+    </div>
+    <section>
+  <h2>1. Overview &amp; Zero-Collection Commitment</h2>
+  <p>FrostLock is a privacy-first digital wellbeing application built to help you limit distracting apps, protect your eyes, and stay focused. FrostLock operates 100% locally on your Android device. We do not require account registration, and we do not collect, store, sell, rent, or transmit personal information, app usage history, or browsing data to any external server. FrostLock contains zero third-party advertising SDKs, analytics trackers, or profiling frameworks.</p>
+</section>
+<section>
+  <h2>2. Data Processed Locally on Your Device</h2>
+  <p>All data used by FrostLock stays strictly within your device's private application storage (Room SQLite database and Jetpack DataStore Preferences) with Android cloud backup disabled (<code>android:allowBackup="false"</code>):</p>
+  <ul>
+    <li>Selected monitored apps, session limits, daily quotas, cooling durations, and 7-day commitment lock anchors.</li>
+    <li>Local usage session timestamps, cooldown lock events, and completed Eye Rest breaks shown in Stats.</li>
+    <li>Custom Web Shield blocked domains, keyword rules, Pomodoro settings, and visual theme preferences.</li>
+  </ul>
+</section>
+<section>
+  <h2>3. Android Permissions &amp; Purposes</h2>
+  <ul>
+    <li><strong>Usage Access (PACKAGE_USAGE_STATS):</strong> Queries Android's local <code>UsageStatsManager</code> to detect which monitored app is open and track active session duration.</li>
+    <li><strong>Display Over Other Apps (SYSTEM_ALERT_WINDOW):</strong> Displays the full-screen cooldown overlay over restricted apps when limits are reached.</li>
+    <li><strong>Accessibility Service (BIND_ACCESSIBILITY_SERVICE â€” Optional):</strong> Used solely by FrostLock Web Shield to read browser address-bar URLs locally in real time to block adult, gambling, and user-blacklisted websites, and to assist with prompt foreground app detection. No URLs, passwords, keystrokes, or screen contents are ever stored or transmitted. See our dedicated <a href="accessibility-disclosure.html">Accessibility Service Disclosure</a>.</li>
+    <li><strong>Foreground Services (FOREGROUND_SERVICE_SPECIAL_USE):</strong> Maintains reliable cooldown timers, Eye Rest schedules, and Pomodoro sessions in the background.</li>
+    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Sends 80% and 1-minute usage warnings, cooldown completion alerts, 20-20-20 Eye Rest prompts, and persistent service indicators.</li>
+    <li><strong>Boot Completed &amp; Ignore Battery Optimizations:</strong> Restores active monitoring and commitment rules after device restarts and prevents OEM background termination.</li>
+    <li><strong>Internet &amp; Network State / Google Play Billing:</strong> Used strictly to verify FrostLock Pro licenses with Google Play and open online legal documentation when tapped by the user.</li>
+  </ul>
+</section>
+<section>
+  <h2>4. Google Play Billing &amp; Payments</h2>
+  <p>FrostLock Pro subscriptions and trials are processed exclusively by Google Play via the official Google Play Billing Library. FrostLock never accesses or stores credit cards, bank accounts, or Google billing credentials. Purchase authenticity is verified locally using cryptographic signatures.</p>
+</section>
+<section>
+  <h2>5. Data Retention &amp; Deletion</h2>
+  <p>Because FrostLock stores zero data on remote servers, you retain complete ownership of your data. You can permanently delete 100% of FrostLock's local data at any time via <strong>Android Settings &rarr; Apps &rarr; FrostLock &rarr; Storage &rarr; Clear Storage</strong>, or by uninstalling the app. See our <a href="data-deletion.html">Data Safety &amp; Deletion Guide</a>.</p>
+</section>
+<section>
+  <h2>6. Children's Privacy</h2>
+  <p>FrostLock is not directed to children under 13 (or the applicable digital consent age in your region), and we do not knowingly collect personal information from children.</p>
+</section>
+<section>
+  <h2>7. International Privacy Rights (GDPR, CCPA/CPRA, India DPDP)</h2>
+  <p>Because FrostLock neither collects nor sells personal data on remote servers, no remote profile exists. If you email us for support, your email address is used solely to answer your request and will be deleted upon request.</p>
+</section>
+<section>
+  <h2>8. Contact Us</h2>
+  <p>If you have questions about this Privacy Policy, contact us at <a href="mailto:support@frostlock.app">support@frostlock.app</a>.</p>
+</section>
+    <footer>
+  <span>&copy; 2026 FrostLock. All rights reserved.</span>
+  <span>
+    <a href="index.html">Legal Hub</a> &middot;
+    <a href="privacy-policy.html">Privacy</a> &middot;
+    <a href="terms-of-service.html">Terms</a> &middot;
+    <a href="accessibility-disclosure.html">Accessibility</a> &middot;
+    <a href="refund-policy.html">Refunds</a> &middot;
+    <a href="data-deletion.html">Data Deletion</a>
+  </span>
+</footer>
+  </div>
+</body>
+</html>
